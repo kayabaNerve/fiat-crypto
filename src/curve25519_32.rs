@@ -23,6 +23,7 @@ pub type fiat_25519_i2 = i8;
 /* The type fiat_25519_loose_field_element is a field element with loose bounds. */
 /* Bounds: [[0x0 ~> 0xc000000], [0x0 ~> 0x6000000], [0x0 ~> 0xc000000], [0x0 ~> 0x6000000], [0x0 ~> 0xc000000], [0x0 ~> 0x6000000], [0x0 ~> 0xc000000], [0x0 ~> 0x6000000], [0x0 ~> 0xc000000], [0x0 ~> 0x6000000]] */
 #[derive(Clone, Copy)]
+#[repr(transparent)]
 pub struct fiat_25519_loose_field_element(pub [u32; 10]);
 
 impl core::ops::Index<usize> for fiat_25519_loose_field_element {
@@ -43,6 +44,7 @@ impl core::ops::IndexMut<usize> for fiat_25519_loose_field_element {
 /* The type fiat_25519_tight_field_element is a field element with tight bounds. */
 /* Bounds: [[0x0 ~> 0x4000000], [0x0 ~> 0x2000000], [0x0 ~> 0x4000000], [0x0 ~> 0x2000000], [0x0 ~> 0x4000000], [0x0 ~> 0x2000000], [0x0 ~> 0x4000000], [0x0 ~> 0x2000000], [0x0 ~> 0x4000000], [0x0 ~> 0x2000000]] */
 #[derive(Clone, Copy)]
+#[repr(transparent)]
 pub struct fiat_25519_tight_field_element(pub [u32; 10]);
 
 impl core::ops::Index<usize> for fiat_25519_tight_field_element {
