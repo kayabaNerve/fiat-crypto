@@ -47,6 +47,7 @@ impl core::ops::IndexMut<usize> for fiat_25519_loose_field_element {
 /** The type fiat_25519_tight_field_element is a field element with tight bounds. */
 /** Bounds: [[0x0 ~> 0x8000000000000], [0x0 ~> 0x8000000000000], [0x0 ~> 0x8000000000000], [0x0 ~> 0x8000000000000], [0x0 ~> 0x8000000000000]] */
 #[derive(Clone, Copy)]
+#[repr(transparent)]
 pub struct fiat_25519_tight_field_element(pub [u64; 5]);
 
 impl core::ops::Index<usize> for fiat_25519_tight_field_element {
